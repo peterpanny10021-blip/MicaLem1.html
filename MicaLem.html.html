@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love Letter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center; /* IMPORTANT: vertical centering */
+    padding:60px 20px;
+    font-family:'Poppins',sans-serif;
+    background:radial-gradient(circle at top,#ffb6c1,#ff7aa2 40%,#ff4f81);
+    overflow-x:hidden;
+
+}
+
+/* Floating Hearts */
+.hearts{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:0;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:20px;
+    opacity:.6;
+    animation:float 10s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(.5);
+        opacity:0;
+    }
+    20%{
+        opacity:.8;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.4);
+        opacity:0;
+    }
+}
+
+/* Main Container */
+.container{
+    position:relative;
+    width:100%;
+    max-width:750px;
+    margin:0 auto;
+    z-index:10;
+}
+
+/* Glow Effects */
+.glow{
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:#fff;
+    border-radius:50%;
+    filter:blur(140px);
+    opacity:.25;
+}
+
+.glow.one{
+    top:-70px;
+    left:-70px;
+}
+
+.glow.two{
+    bottom:-70px;
+    right:-70px;
+}
+
+/* Letter Card */
+.card{
+    width:100%;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.3);
+    border-radius:30px;
+    padding:50px;
+    color:#fff;
+    box-shadow:0 15px 50px rgba(0,0,0,.25);
+    animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    text-align:center;
+    margin-bottom:25px;
+    text-shadow:0 0 15px rgba(255,255,255,.7);
+}
+
+p{
+    font-size:18px;
+    line-height:2;
+    font-weight:300;
+}
+
+.signature{
+    margin-top:40px;
+    text-align:center; /* THIS centers everything */
+}
+
+.signature .label{
+    font-family:'Great Vibes',cursive;
+    font-size:40px;
+    font-weight:400;
+    margin-bottom:8px;
+    color:#fff;
+}
+
+.signature .name{
+    font-family:'italic',sans-serif;
+    font-size:22px;
+    font-weight:500;
+    font-style:italic;
+    letter-spacing:1px;
+    color:#fff;
+}
+
+@media (max-width:768px){
+
+    body{
+        padding:30px 15px;
+    }
+
+    .card{
+        padding:30px;
+    }
+
+    h1{
+        font-size:48px;
+    }
+
+    p{
+        font-size:16px;
+        line: height 1.5;
+    }
+
+    .signature{
+        font-size:34px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts">
+
+<span class="heart" style="left:5%;animation-delay:0s;">❤</span>
+<span class="heart" style="left:15%;animation-delay:2s;">❤</span>
+<span class="heart" style="left:30%;animation-delay:4s;">❤</span>
+<span class="heart" style="left:45%;animation-delay:1s;">❤</span>
+<span class="heart" style="left:60%;animation-delay:5s;">❤</span>
+<span class="heart" style="left:72%;animation-delay:3s;">❤</span>
+<span class="heart" style="left:84%;animation-delay:6s;">❤</span>
+<span class="heart" style="left:95%;animation-delay:2s;">❤</span>
+
+</div>
+
+<div class="container">
+
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<div class="card">
+
+<h1>To My Mica Lem</h1>
+
+<p>
+Tanaydana, Mica Lem.
+
+<br><br>
+
+I know we haven't known each other for very long, and we don't get to talk very often, but I'm really glad that our paths crossed online.
+
+<br><br>
+
+Even though our conversations are few, I appreciate every one of them. Sometimes a simple message can brighten someone's day, and I hope our conversations have done that for both of us.
+
+<br><br>
+
+It's amazing how the internet can connect people from different places. Even without meeting in person, you've become someone I'm happy to know. Thank you for your kindness, your time, and for being someone I can talk to whenever the chance comes.
+
+<br><br>
+
+I hope life is treating you well. I wish you success in everything you're working toward, good health, and plenty of reasons to smile every day. Keep believing in yourself because I'm sure you can achieve great things.
+
+<br><br>
+
+Maybe one day we'll have more opportunities to talk, share stories, and become even better friends. Until then, I'm grateful that we met, even if it was only through a screen.
+
+<br><br>
+
+Take care of yourself, and thank you for being part of my journey, no matter how small our conversations may seem.
+
+</p>
+
+<div class="signature">
+    <div class="label">This is me</div>
+    <div class="name">kupal pero mapagmahal</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
